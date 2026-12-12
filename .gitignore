@@ -1,0 +1,56 @@
+# Build outputs.
+**/BuildFiles/*
+/BuildFiles/
+**/build/
+*.o
+*.obj
+*.a
+*.so
+*.elf
+*.img
+!/kernel8.img
+*.map
+*.list
+*.d
+
+# Local project skeleton, IDE settings and Windows launchers.
+.gitkeep
+*.bat
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.code-workspace
+
+# Local helpers, references, agent instructions and report sources.
+/verify.py
+/docs/
+/report/
+/Eco.AI.Promts/
+AGENTS.md
+/.agents/
+/.codex/
+/.superpowers/
+
+# Local environment and editor caches.
+.env
+.env.local
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+*.swp
+*~
+**/.vscode/
+*.suo
+*.sdf
+*.vcxproj.user
+/.local/
+
+# Local SDK, toolchain and downloaded archives.
+/Materials/
+/Eco.Framework*/
+/eco-aarch64-*/
+*.zip
+*.7z
+*.tar.*
+*.S2
